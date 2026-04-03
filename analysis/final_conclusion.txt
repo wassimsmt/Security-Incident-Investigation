@@ -1,0 +1,7 @@
+The logs indicate a likely brute-force attack followed by unauthorized access.
+
+The creation of a new admin account suggests persistence.
+
+The outbound connection and file compression may indicate data exfiltration activity.
+
+Immediate action should include isolating the system, disabling suspicious accounts, and reviewing network traffic.
